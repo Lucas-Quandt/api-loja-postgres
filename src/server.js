@@ -4,7 +4,7 @@ const app = require('./app');
 
 const PORT = Number(process.env.PORT) || 3000;
 
-// Escuta em 0.0.0.0 para aceitar conexoes do localhost e do Emulador Android (10.0.2.2)
+// Escuta em 0.0.0.0 para aceitar conexoes do localhost, Emulador Android (10.0.2.2) e Render
 app.listen(PORT, '0.0.0.0', () => {
-  console.log(`Servidor rodando em http://localhost:${PORT} (Emulador: http://10.0.2.2:${PORT})`);
+  console.log(`Servidor rodando na porta ${PORT} (Local: http://localhost:${PORT})`);
 });
