@@ -1,0 +1,13 @@
+// Arquivo: src/routes/produtoRoutes.js
+const express = require('express');
+const produtoController = require('../controllers/produtoController');
+
+const router = express.Router();
+
+router.get('/', produtoController.listar);
+router.get('/:id', produtoController.buscarPorId);
+router.post('/', produtoController.criar);
+router.put('/:id', produtoController.atualizar);
+router.delete('/:id', produtoController.excluir);
+
+module.exports = router;
